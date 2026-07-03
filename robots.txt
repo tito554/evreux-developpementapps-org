@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://evreux.developpementapps.org/sitemap.xml
